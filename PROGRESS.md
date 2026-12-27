@@ -8,29 +8,32 @@
 
 ---
 
-## Ringkasan Progres (Langkah 5 — Checkpoint `FieldPlot` Selesai ✅)
+## Ringkasan Progres (Langkah 5B Selesai ✅)
 
-| Metrik | Langkah 3 | Langkah 4 | Langkah 5 (Sekarang) |
+| Metrik | Langkah 4 | Langkah 5A (`FieldPlot`) | Langkah 5B (Sekarang) |
 | :--- | ---: | ---: | ---: |
-| **Total fungsi C aktif di-link (`make compare`)** | `1,478` | `1,569` | **`1,583`** *(+14 fungsi `FieldPlot` live C)* |
-| **Cakupan fungsi `symbol_map` (`3,454`)** | `42.79%` | `44.64%` | **`1,554 / 3,454` (`44.99%`)** *(+29 fungsi leaf di luar `symbol_map`)* |
-| **Byte kode C aktif di-link (incl. align pad)** | `51,108 B` (`5.90%`) | `54,120 B` (`6.25%`) | **`55,148 B` (`6.37%`)** *(+1,028 B)* |
-| **Auto-matched (`src/matched/*.c`)** | `1,464` | `1,462` | **`1,462`** |
-| **Hand-matched bernama (`src/*.c`)** | `14` *(4 file)* | `107` *(21 file)* | **`121` *(25 file C bersih, `4,380 B`)*** |
-| **Runtime helpers terpetakan** | `14` (`_call_via_rX`) | `21` | **`21`** (`_call_via_r0..r13` + `__divsi3`/`__modsi3`/`__udivsi3`/`__umodsi3`/`rand`/`memcpy`/`strlen`) |
-| **Alias linker `PROVIDE()` aktif** | `14` | `107` | **`121`** |
+| **Total fungsi C aktif di-link (`make compare`)** | `1,569` | `1,583` | **`1,640`** *(+57 net fungsi live C)* |
+| **Cakupan fungsi `symbol_map` (`3,454`)** | `44.64%` | `44.99%` | **`1,580 / 3,454` (`45.74%`)** *(+60 fungsi leaf di luar `symbol_map`)* |
+| **Byte kode C aktif di-link (incl. align pad)** | `54,120 B` (`6.25%`) | `55,148 B` (`6.37%`) | **`56,324 B` (`6.51%`)** *(+1,176 B)* |
+| **Auto-matched (`src/matched/*.c`)** | `1,462` | `1,462` | **`1,451`** *(11 dipromosikan ke file bernama)* |
+| **Hand-matched bernama (`src/*.c`)** | `107` *(21 file)* | `121` *(25 file)* | **`189` *(31 file C bersih, `5,860 B`)*** |
+| **Runtime helpers terpetakan** | `21` | `21` | **`21`** (`_call_via_r0..r13` + `__divsi3`/`__modsi3`/`__udivsi3`/`__umodsi3`/`rand`/`memcpy`/`strlen`) |
+| **Alias linker `PROVIDE()` aktif** | `107` | `121` | **`189`** |
 
 ### Progres Domain Gameplay Inti (`symbol_map`)
-| Domain | Langkah 4 | Langkah 5 (Sekarang) | Catatan |
+| Domain | Sebelumnya | Sekarang (5B) | Catatan |
 | :--- | ---: | ---: | :--- |
+| **`FarmHouse` (Rumah, Dapur & Perabot)** | `7 / 29` (`24.1%`) | **`26 / 29` (`89.7%`)** | **+27 fungsi leaf tambahan (`53` fungsi FarmHouse live di C, `988 B`)!** |
+| **`ShippingBin` (Kotak Penjualan)** | `3 / 8` (`37.5%`) | **`7 / 8` (`87.5%`)** | **+7 fungsi entry/leaf tambahan (`14` fungsi ShippingBin live di C, `464 B`)!** |
 | **`Barn` (Kandang Sapi & Domba)** | `44 / 51` (`86.3%`) | **`44 / 51` (`86.3%`)** | +14 fungsi leaf tambahan (`58` fungsi Barn live di C!) |
 | **`Coop` (Kandang Ayam & Inkubator)** | `30 / 35` (`85.7%`) | **`30 / 35` (`85.7%`)** | +11 fungsi leaf tambahan (`41` fungsi Coop live di C!) |
+| **`ToolStack` (Tumpukan Alat/Benih)** | `4 / 7` (`57.1%`) | **`5 / 7` (`71.4%`)** | `ToolStack_SubtractAmount` 0-diff |
 | **`farmer` (Stat Pemain & ToolStat)** | `39 / 55` (`70.9%`) | **`39 / 55` (`70.9%`)** | `Farmer` `+0x00..+0x52` & `ToolStat` terpetakan penuh |
-| **`FieldPlot` (Lahan & Tanaman)** | `1 / 22` (`4.5%`) | **`13 / 22` (`59.1%`)** | **+14 fungsi live C (`1,028 B`, termasuk 2 fungsi leaf), `struct FieldPlot` 4B terverifikasi penuh!** |
+| **`FieldPlot` (Lahan & Tanaman)** | `1 / 22` (`4.5%`) | **`13 / 22` (`59.1%`)** | +14 fungsi live C (`1,028 B`), `struct FieldPlot` 4B terverifikasi penuh |
 
 ---
 
-## Daftar 25 File C Bernama yang Sudah 100% Byte-Match (`0` Diff)
+## Daftar 31 File C Bernama yang Sudah 100% Byte-Match (`0` Diff)
 
 ### 1. Coop — 9 File (`33` fungsi bernama, `1,148 B`, header [`include/livestock.h`](include/livestock.h))
 | File | Rentang ROM | Ukuran | Fungsi |
@@ -73,24 +76,42 @@
 | [`src/field_plot_place.c`](src/field_plot_place.c) | `0x0800A6C8..0x0800A7B0` | `232 B` | `FieldPlot_CanPlaceItem`, `FieldPlot_PlaceItem`, `FieldPlot_IsWalkableObstacle` |
 | [`src/field_plot_sprite.c`](src/field_plot_sprite.c) | `0x0800AF20..0x0800AF5C` | `60 B` | `FieldPlot_GetSoilSprite` |
 
+### 5. ShippingBin & ShippingBinEntry — 2 File (`14` fungsi bernama, `464 B`, header [`include/shipping_bin.h`](include/shipping_bin.h))
+| File | Rentang ROM | Ukuran | Fungsi |
+| :--- | :--- | ---: | :--- |
+| [`src/shipping_bin.c`](src/shipping_bin.c) | `0x0800B0DC..0x0800B20C` | `304 B` | `ShippingBin_Ctor`, `ShippingBin_GetEarnings`, `ShippingBin_IsDisplayEnabled`, `ShippingBin_GetAmountShipped`, `ShippingBin_HasShippedOneOfEachProduct`, `ShippingBin_HasShippedOneOfEachCrop`, `ShippingBin_HasShippedOneOfEachMineral` |
+| [`src/shipping_bin_entry.c`](src/shipping_bin_entry.c) | `0x0800B24C..0x0800B2EC` | `160 B` | `ShippingBin_ClearEarnings`, `ShippingBin_ForceEnableDisplay`, `ShippingBinEntry_Ctor`, `ShippingBinEntry_IsDisplayEnabled`, `ShippingBinEntry_GetAmount`, `ShippingBinEntry_Increment`, `ShippingBinEntry_ForceEnableDisplay` |
+
+### 6. FarmHouse (Rumah, Dapur & Perabot) — 3 File (`53` fungsi bernama, `988 B`, header [`include/farm_house.h`](include/farm_house.h))
+| File | Rentang ROM | Ukuran | Fungsi |
+| :--- | :--- | ---: | :--- |
+| [`src/farm_house_getters.c`](src/farm_house_getters.c) | `0x0800BF1C..0x0800C024` | `264 B` | `FarmHouse_GetFridgeConst`, `FarmHouse_GetShelfConst`, `FarmHouse_GetRecordPlayerConst`, + 22 getter perabot, dapur, & stocking |
+| [`src/farm_house_core.c`](src/farm_house_core.c) | `0x0800C024..0x0800C194` | `368 B` | `FarmHouse_UpgradeHouseLevel`, `FarmHouse_GetFridge`, `FarmHouse_GetShelf`, `FarmHouse_GetRecordPlayer`, `FarmHouse_SetWindowStyle`, `FarmHouse_SetMailboxStyle`, `FarmHouse_SetDoghouseStyle`, `FarmHouse_AddBathroom`, `FarmHouse_AddFridge`, `FarmHouse_AddShelf`, `FarmHouse_AddRecordPlayer`, `FarmHouse_AddLargeBed`, `FarmHouse_AddCarpet` |
+| [`src/farm_house_kitchen.c`](src/farm_house_kitchen.c) | `0x0800C22C..0x0800C390` | `356 B` | `FarmHouse_AddClock`, `FarmHouse_AddMirror`, `FarmHouse_AddStocking`, `FarmHouse_ClearStockingAndUnk`, `FarmHouse_LightFireplace`, `FarmHouse_AddKitchen`, + 8 alat masak (`Knife`..`SeasoningSet`), `FarmHouse_SetStockingArticleId` |
+
+### 7. ToolStack — 1 File (`1` fungsi bernama, `28 B`, header [`include/tool.h`](include/tool.h))
+| File | Rentang ROM | Ukuran | Fungsi |
+| :--- | :--- | ---: | :--- |
+| [`src/tool_stack.c`](src/tool_stack.c) | `0x0800DC8C..0x0800DCA8` | `28 B` | `ToolStack_SubtractAmount` |
+
 ---
 
 ## Catatan Jujur Sisa Fungsi `Coop` (5) & `Barn` (7)
 Fungsi yang belum dipromosikan tetap di-link dari byte ROM asli (tanpa pemalsuan `.byte`/asm):
 - **Coop (5 sisa di `symbol_map`):** `Coop_Ctor` (`0x0800C450`, 260B), `Coop_DayUpdate` (`0x0800C9EC`, 400B), `Coop_AttemptHatch` (`0x0800CBCC`, 224B), `CoopSlot_Remove` (`0x0800CD20`, 24B — `and r0, r1` vs `and r1, r0` ciri `cc1plus`), `Livestock_CopyCtor` (`0x080D7C40`, 188B — exact 188B tetapi swap `r4`/`r5` ciri `cc1plus`).
 - **Barn (7 sisa di `symbol_map`):** `Barn_Ctor` (`0x0800CDBC`, 156B — exact 156B, selisih 9B urutan register `std::fill_n`), `Barn_RemoveAndRememberUnk` (`0x0800D4D4`, 220B), `Barn_DayUpdate` (`0x0800D5B0`, 604B), `Barn_AttemptBirth` (`0x0800D8A8`, 364B), `BarnSlot_InsertSheep` (`0x0800DAE4`, 48B — exact 48B, selisih 1 `movs r0, #1` `cc1plus`), `BarnSlot_Remove` (`0x0800DB14`, 24B — `cc1plus`), `Barn_CountPregnant` (`0x080869A0`, 104B — exact 104B, swap `r6`/`r7`).
-- **Catatan struktur:** seluruh layout `struct Coop` (`0x1E0` = 480B), `struct Barn` (`0x3EC` = 1004B), `struct BarnSlot` (`0x3C` = 60B, 30 bit header masih kosong), `struct Sheep`/`Cow`, `struct Farmer` (`+0x00..+0x52`), dan `struct FieldPlot` (`4 B` bitfield) sudah 100% terverifikasi terhadap `baserom_a4ni.gba`.
+- **Catatan struktur:** seluruh layout `struct Coop` (`0x1E0` = 480B), `struct Barn` (`0x3EC` = 1004B), `struct BarnSlot` (`0x3C` = 60B, 30 bit header masih kosong), `struct Sheep`/`Cow`, `struct Farmer` (`+0x00..+0x52`), `struct FieldPlot` (`4 B`), `struct ShippingBin` (`103` item), dan `struct FarmHouse` sudah 100% terverifikasi terhadap `baserom_a4ni.gba`.
 
 ---
 
-## Rencana Lanjutan (Sesi Berikutnya)
-1. Lanjutkan decompile domain **`ShippingBin`**, **`HudShop`**, dan **`Tool`/`FarmHouse`** (semuanya file ringan) agar seluruh sistem ekonomi + toko aktif di C.
-2. Push repo `decomp_a4ni/` ke GitHub (tanpa ROM/save/APK) agar progres tersimpan permanen dan bisa dilanjutkan kapan saja.
+## Rencana Lanjutan (Langkah 6)
+1. Decompile domain **`RucksackItem`** (`0x0800F004..0x0800F170`), **`Animal`** / **`Horse`** / **`Dog`**, dan **`Calendar`/`Weather`**.
+2. Uji eksperimen **shiftable C build** (mengubah logika langsung di `src/*.c` lalu compile ulang ROM baru) untuk membuka jalan tambah spesies hewan baru!
 
 ## Cara Build & Verifikasi
 ```bash
 cd /home/antigravity/hm-fomt-decomp/decomp_a4ni
 make match        # scan 1,907 kandidat pure-C dengan pret/agbcc
-make promote      # promosikan semua EXACT_MATCH + 25 unit manual (121 fungsi bernama)
-make -j4 compare  # compile 1,583 fungsi C + link + verifikasi SHA-1 byte-identical
+make promote      # promosikan semua EXACT_MATCH + 31 unit manual (189 fungsi bernama)
+make -j4 compare  # compile 1,640 fungsi C + link + verifikasi SHA-1 byte-identical
 ```

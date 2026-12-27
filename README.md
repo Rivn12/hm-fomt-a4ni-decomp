@@ -6,11 +6,14 @@ Proyek **matching decompilation** ke bahasa C untuk *Harvest Moon: Friends of Mi
 
 ## Status Saat Ini
 - **Verifikasi Build:** `make -j4 compare` → **`hm_fomt_a4ni.gba: OK`** (100% byte-identical, SHA-1: `93b9651e1718a6108b4438ec809931c7d12bca2d`)
-- **Total Fungsi C Aktif:** **`1,583` fungsi** (`1,462` auto-matched di `src/matched/` + **`121` fungsi bernama** di `25` file `src/*.c`) = **`55,148 B`** (`6.37%` kode)
-- **Cakupan `symbol_map`:** **`1,554 / 3,454` (`44.99%`)**
+- **Total Fungsi C Aktif:** **`1,640` fungsi** (`1,451` auto-matched di `src/matched/` + **`189` fungsi bernama** di `31` file `src/*.c`) = **`56,324 B`** (`6.51%` kode)
+- **Cakupan `symbol_map`:** **`1,580 / 3,454` (`45.74%`)**
 - **Domain Gameplay Inti:**
+  - `FarmHouse` (Rumah, Dapur & Perabot): **`26 / 29` (`89.7%`)**
+  - `ShippingBin` (Kotak Penjualan): **`7 / 8` (`87.5%`)**
   - `Barn` (Kandang Sapi & Domba): **`44 / 51` (`86.3%`)**
   - `Coop` (Kandang Ayam & Inkubator): **`30 / 35` (`85.7%`)**
+  - `ToolStack` (Tumpukan Alat/Benih): **`5 / 7` (`71.4%`)**
   - `farmer` (Stat Pemain & ToolStat): **`39 / 55` (`70.9%`)**
   - `FieldPlot` (Lahan & Tanaman): **`13 / 22` (`59.1%`)**
 
