@@ -5840,12 +5840,6 @@ build/src/matched/func_0809AB8C.o: src/matched/func_0809AB8C.c
 	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809AB8C.i
 	tools/agbcc/bin/agbcc build/src/matched/func_0809AB8C.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809AB8C.s
 	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809AB8C.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809B2DC.o
-build/src/matched/func_0809B2DC.o: src/matched/func_0809B2DC.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809B2DC.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809B2DC.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809B2DC.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809B2DC.s -o $@
 MATCHED_OBJS += build/src/matched/func_0809B388.o
 build/src/matched/func_0809B388.o: src/matched/func_0809B388.c
 	@mkdir -p $(dir $@)
@@ -5858,13 +5852,6 @@ build/src/matched/func_0809B3A4.o: src/matched/func_0809B3A4.c
 	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809B3A4.i
 	tools/agbcc/bin/agbcc build/src/matched/func_0809B3A4.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809B3A4.s
 	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809B3A4.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809B8F0.o
-build/src/matched/func_0809B8F0.o: src/matched/func_0809B8F0.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809B8F0.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809B8F0.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809B8F0.s
-	printf "\n\t.align 2, 0\n" >> build/src/matched/func_0809B8F0.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809B8F0.s -o $@
 MATCHED_OBJS += build/src/matched/func_0809BB34.o
 build/src/matched/func_0809BB34.o: src/matched/func_0809BB34.c
 	@mkdir -p $(dir $@)
@@ -5897,82 +5884,6 @@ build/src/matched/func_0809BC48.o: src/matched/func_0809BC48.c
 	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809BC48.i
 	tools/agbcc/bin/agbcc build/src/matched/func_0809BC48.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809BC48.s
 	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809BC48.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809BC8C.o
-build/src/matched/func_0809BC8C.o: src/matched/func_0809BC8C.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809BC8C.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809BC8C.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809BC8C.s
-	printf "\n\t.align 2, 0\n" >> build/src/matched/func_0809BC8C.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809BC8C.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809BCC0.o
-build/src/matched/func_0809BCC0.o: src/matched/func_0809BCC0.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809BCC0.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809BCC0.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809BCC0.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809BCC0.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809BCF0.o
-build/src/matched/func_0809BCF0.o: src/matched/func_0809BCF0.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809BCF0.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809BCF0.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809BCF0.s
-	printf "\n\t.align 2, 0\n" >> build/src/matched/func_0809BCF0.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809BCF0.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809BD38.o
-build/src/matched/func_0809BD38.o: src/matched/func_0809BD38.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809BD38.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809BD38.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809BD38.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809BD38.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809BD70.o
-build/src/matched/func_0809BD70.o: src/matched/func_0809BD70.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809BD70.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809BD70.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809BD70.s
-	printf "\n\t.align 2, 0\n" >> build/src/matched/func_0809BD70.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809BD70.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809BD90.o
-build/src/matched/func_0809BD90.o: src/matched/func_0809BD90.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809BD90.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809BD90.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809BD90.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809BD90.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809BDC0.o
-build/src/matched/func_0809BDC0.o: src/matched/func_0809BDC0.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809BDC0.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809BDC0.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809BDC0.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809BDC0.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809BE08.o
-build/src/matched/func_0809BE08.o: src/matched/func_0809BE08.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809BE08.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809BE08.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809BE08.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809BE08.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809BE74.o
-build/src/matched/func_0809BE74.o: src/matched/func_0809BE74.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809BE74.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809BE74.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809BE74.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809BE74.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809BEBC.o
-build/src/matched/func_0809BEBC.o: src/matched/func_0809BEBC.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809BEBC.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809BEBC.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809BEBC.s
-	printf "\n\t.align 2, 0\n" >> build/src/matched/func_0809BEBC.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809BEBC.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809BF18.o
-build/src/matched/func_0809BF18.o: src/matched/func_0809BF18.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809BF18.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809BF18.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809BF18.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809BF18.s -o $@
-MATCHED_OBJS += build/src/matched/func_0809BF48.o
-build/src/matched/func_0809BF48.o: src/matched/func_0809BF48.c
-	@mkdir -p $(dir $@)
-	$(CPP) $(CPPFLAGS) $< -o build/src/matched/func_0809BF48.i
-	tools/agbcc/bin/agbcc build/src/matched/func_0809BF48.i -O2 -mthumb-interwork -fhex-asm -o build/src/matched/func_0809BF48.s
-	$(AS) -mcpu=arm7tdmi -mthumb-interwork build/src/matched/func_0809BF48.s -o $@
 MATCHED_OBJS += build/src/matched/func_0809C0A0.o
 build/src/matched/func_0809C0A0.o: src/matched/func_0809C0A0.c
 	@mkdir -p $(dir $@)

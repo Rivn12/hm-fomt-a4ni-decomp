@@ -1611,16 +1611,7 @@ func_0809B220:
 	.thumb_func
 func_0809B230:
 	.incbin "baserom_a4ni.gba", 0x09B230, 0x000048
-	.globl func_0809B278
-	.thumb_func
-func_0809B278:
-	.incbin "baserom_a4ni.gba", 0x09B278, 0x000030
-	.globl func_0809B2A8
-	.thumb_func
-func_0809B2A8:
-	.incbin "baserom_a4ni.gba", 0x09B2A8, 0x000034
 	.section .raw_0386, "ax", %progbits
-	.incbin "baserom_a4ni.gba", 0x09B2E8, 0x000044
 	.globl func_0809B32C
 	.thumb_func
 func_0809B32C:
@@ -1637,7 +1628,11 @@ func_0809B3B0:
 	.globl func_0809B3C8
 	.thumb_func
 func_0809B3C8:
-	.incbin "baserom_a4ni.gba", 0x09B3C8, 0x0000DC
+	.incbin "baserom_a4ni.gba", 0x09B3C8, 0x00008C
+	.globl func_0809B454
+	.thumb_func
+func_0809B454:
+	.incbin "baserom_a4ni.gba", 0x09B454, 0x000050
 	.globl func_0809B4A4
 	.thumb_func
 func_0809B4A4:
@@ -1653,7 +1648,11 @@ func_0809B504:
 	.globl func_0809B50C
 	.thumb_func
 func_0809B50C:
-	.incbin "baserom_a4ni.gba", 0x09B50C, 0x000118
+	.incbin "baserom_a4ni.gba", 0x09B50C, 0x00002C
+	.globl func_0809B538
+	.thumb_func
+func_0809B538:
+	.incbin "baserom_a4ni.gba", 0x09B538, 0x0000EC
 	.globl func_0809B624
 	.thumb_func
 func_0809B624:
@@ -1673,7 +1672,11 @@ func_0809B65C:
 	.globl func_0809B674
 	.thumb_func
 func_0809B674:
-	.incbin "baserom_a4ni.gba", 0x09B674, 0x0001FC
+	.incbin "baserom_a4ni.gba", 0x09B674, 0x0001B4
+	.globl func_0809B828
+	.thumb_func
+func_0809B828:
+	.incbin "baserom_a4ni.gba", 0x09B828, 0x000048
 	.globl func_0809B870
 	.thumb_func
 func_0809B870:
@@ -1682,35 +1685,8 @@ func_0809B870:
 	.thumb_func
 func_0809B8B0:
 	.incbin "baserom_a4ni.gba", 0x09B8B0, 0x00000C
-	.globl func_0809B8BC
-	.thumb_func
-func_0809B8BC:
-	.incbin "baserom_a4ni.gba", 0x09B8BC, 0x000018
-	.globl func_0809B8D4
-	.thumb_func
-func_0809B8D4:
-	.incbin "baserom_a4ni.gba", 0x09B8D4, 0x00001C
 	.section .raw_0388, "ax", %progbits
-	.globl func_0809B8FC
-	.thumb_func
-func_0809B8FC:
-	.incbin "baserom_a4ni.gba", 0x09B8FC, 0x000044
-	.globl func_0809B940
-	.thumb_func
-func_0809B940:
-	.incbin "baserom_a4ni.gba", 0x09B940, 0x00000C
-	.globl func_0809B94C
-	.thumb_func
-func_0809B94C:
-	.incbin "baserom_a4ni.gba", 0x09B94C, 0x00001C
-	.globl func_0809B968
-	.thumb_func
-func_0809B968:
-	.incbin "baserom_a4ni.gba", 0x09B968, 0x000008
-	.globl func_0809B970
-	.thumb_func
-func_0809B970:
-	.incbin "baserom_a4ni.gba", 0x09B970, 0x0001C4
+	.incbin "baserom_a4ni.gba", 0x09B9D4, 0x000160
 	.section .raw_0389, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09BB48, 0x00001C
 	.globl func_0809BB64
@@ -1727,77 +1703,50 @@ func_0809BC24:
 func_0809BC40:
 	.incbin "baserom_a4ni.gba", 0x09BC40, 0x000008
 	.section .raw_0391, "ax", %progbits
-	.incbin "baserom_a4ni.gba", 0x09BC64, 0x000028
-	.section .raw_0392, "ax", %progbits
-	.globl func_0809BCAC
-	.thumb_func
-func_0809BCAC:
-	.incbin "baserom_a4ni.gba", 0x09BCAC, 0x000014
-	.section .raw_0393, "ax", %progbits
-	.incbin "baserom_a4ni.gba", 0x09BCFC, 0x000024
-	.globl func_0809BD20
-	.thumb_func
-func_0809BD20:
-	.incbin "baserom_a4ni.gba", 0x09BD20, 0x000018
-	.section .raw_0394, "ax", %progbits
-	.incbin "baserom_a4ni.gba", 0x09BD48, 0x000028
-	.section .raw_0395, "ax", %progbits
-	.incbin "baserom_a4ni.gba", 0x09BE38, 0x00000C
-	.globl func_0809BE44
-	.thumb_func
-func_0809BE44:
-	.incbin "baserom_a4ni.gba", 0x09BE44, 0x000030
-	.section .raw_0396, "ax", %progbits
-	.incbin "baserom_a4ni.gba", 0x09BE94, 0x000028
-	.section .raw_0397, "ax", %progbits
-	.globl func_0809BEDC
-	.thumb_func
-func_0809BEDC:
-	.incbin "baserom_a4ni.gba", 0x09BEDC, 0x000024
 	.globl func_0809BF00
 	.thumb_func
 func_0809BF00:
 	.incbin "baserom_a4ni.gba", 0x09BF00, 0x000018
-	.section .raw_0398, "ax", %progbits
-	.incbin "baserom_a4ni.gba", 0x09BF84, 0x0000E4
+	.section .raw_0392, "ax", %progbits
+	.incbin "baserom_a4ni.gba", 0x09BFE8, 0x000080
 	.globl func_0809C068
 	.thumb_func
 func_0809C068:
 	.incbin "baserom_a4ni.gba", 0x09C068, 0x000038
-	.section .raw_0399, "ax", %progbits
+	.section .raw_0393, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09C0D4, 0x000070
-	.section .raw_0400, "ax", %progbits
+	.section .raw_0394, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09C160, 0x0000CC
 	.globl func_0809C22C
 	.thumb_func
 func_0809C22C:
 	.incbin "baserom_a4ni.gba", 0x09C22C, 0x0000D8
-	.section .raw_0401, "ax", %progbits
+	.section .raw_0395, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09C318, 0x000074
-	.section .raw_0402, "ax", %progbits
+	.section .raw_0396, "ax", %progbits
 	.globl func_0809C3E0
 	.thumb_func
 func_0809C3E0:
 	.incbin "baserom_a4ni.gba", 0x09C3E0, 0x000040
-	.section .raw_0403, "ax", %progbits
+	.section .raw_0397, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09C474, 0x000040
-	.section .raw_0404, "ax", %progbits
+	.section .raw_0398, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09C4EC, 0x0000C8
-	.section .raw_0405, "ax", %progbits
+	.section .raw_0399, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09C600, 0x000094
-	.section .raw_0406, "ax", %progbits
+	.section .raw_0400, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09C6BC, 0x0006BC
-	.section .raw_0407, "ax", %progbits
+	.section .raw_0401, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09CD98, 0x000034
-	.section .raw_0408, "ax", %progbits
+	.section .raw_0402, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09CE30, 0x00004C
-	.section .raw_0409, "ax", %progbits
+	.section .raw_0403, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09CE8C, 0x00058C
-	.section .raw_0410, "ax", %progbits
+	.section .raw_0404, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09D470, 0x000430
-	.section .raw_0411, "ax", %progbits
+	.section .raw_0405, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09D8D4, 0x0008A0
-	.section .raw_0412, "ax", %progbits
+	.section .raw_0406, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09E1B4, 0x000120
 	.globl func_0809E2D4
 	.thumb_func
@@ -1807,7 +1756,7 @@ func_0809E2D4:
 	.thumb_func
 func_0809E33C:
 	.incbin "baserom_a4ni.gba", 0x09E33C, 0x000034
-	.section .raw_0413, "ax", %progbits
+	.section .raw_0407, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09E398, 0x000044
 	.globl func_0809E3DC
 	.thumb_func
@@ -1817,7 +1766,7 @@ func_0809E3DC:
 	.thumb_func
 func_0809E3E8:
 	.incbin "baserom_a4ni.gba", 0x09E3E8, 0x0000DC
-	.section .raw_0414, "ax", %progbits
+	.section .raw_0408, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09E4F4, 0x000168
 	.globl func_0809E65C
 	.thumb_func
@@ -1827,45 +1776,45 @@ func_0809E65C:
 	.thumb_func
 func_0809E66C:
 	.incbin "baserom_a4ni.gba", 0x09E66C, 0x000134
-	.section .raw_0415, "ax", %progbits
+	.section .raw_0409, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09E7C8, 0x000010
 	.globl func_0809E7D8
 	.thumb_func
 func_0809E7D8:
 	.incbin "baserom_a4ni.gba", 0x09E7D8, 0x000190
-	.section .raw_0416, "ax", %progbits
+	.section .raw_0410, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09E994, 0x000138
-	.section .raw_0417, "ax", %progbits
+	.section .raw_0411, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09EBA8, 0x00002C
-	.section .raw_0418, "ax", %progbits
+	.section .raw_0412, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09EBEC, 0x0000EC
-	.section .raw_0419, "ax", %progbits
+	.section .raw_0413, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09ED04, 0x000060
-	.section .raw_0420, "ax", %progbits
+	.section .raw_0414, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09EE4C, 0x000040
-	.section .raw_0421, "ax", %progbits
+	.section .raw_0415, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09EEC4, 0x00000C
-	.section .raw_0422, "ax", %progbits
+	.section .raw_0416, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x09EEE8, 0x00149C
-	.section .raw_0423, "ax", %progbits
+	.section .raw_0417, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A03B8, 0x0000D8
 	.globl func_080A0490
 	.thumb_func
 func_080A0490:
 	.incbin "baserom_a4ni.gba", 0x0A0490, 0x000074
-	.section .raw_0424, "ax", %progbits
+	.section .raw_0418, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A0518, 0x000090
-	.section .raw_0425, "ax", %progbits
+	.section .raw_0419, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A05E0, 0x000424
-	.section .raw_0426, "ax", %progbits
+	.section .raw_0420, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A0A1C, 0x000038
 	.globl func_080A0A54
 	.thumb_func
 func_080A0A54:
 	.incbin "baserom_a4ni.gba", 0x0A0A54, 0x000084
-	.section .raw_0427, "ax", %progbits
+	.section .raw_0421, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A0B18, 0x000960
-	.section .raw_0428, "ax", %progbits
+	.section .raw_0422, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A1484, 0x000508
 	.globl func_080A198C
 	.thumb_func
@@ -1875,15 +1824,15 @@ func_080A198C:
 	.thumb_func
 func_080A19EC:
 	.incbin "baserom_a4ni.gba", 0x0A19EC, 0x00005C
-	.section .raw_0429, "ax", %progbits
+	.section .raw_0423, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A1A4C, 0x000248
-	.section .raw_0430, "ax", %progbits
+	.section .raw_0424, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A1CBC, 0x0001EC
 	.globl func_080A1EA8
 	.thumb_func
 func_080A1EA8:
 	.incbin "baserom_a4ni.gba", 0x0A1EA8, 0x00002C
-	.section .raw_0431, "ax", %progbits
+	.section .raw_0425, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A1EF4, 0x000318
 	.globl func_080A220C
 	.thumb_func
@@ -1893,15 +1842,15 @@ func_080A220C:
 	.thumb_func
 func_080A25B0:
 	.incbin "baserom_a4ni.gba", 0x0A25B0, 0x001194
-	.section .raw_0432, "ax", %progbits
+	.section .raw_0426, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A37A8, 0x00044C
-	.section .raw_0433, "ax", %progbits
+	.section .raw_0427, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A3CF4, 0x00017C
-	.section .raw_0434, "ax", %progbits
+	.section .raw_0428, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A3E90, 0x000808
-	.section .raw_0435, "ax", %progbits
+	.section .raw_0429, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A46AC, 0x000108
-	.section .raw_0436, "ax", %progbits
+	.section .raw_0430, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A480C, 0x000288
 	.globl func_080A4A94
 	.thumb_func
@@ -1919,17 +1868,17 @@ func_080A5960:
 	.thumb_func
 func_080A59BC:
 	.incbin "baserom_a4ni.gba", 0x0A59BC, 0x0000E0
-	.section .raw_0437, "ax", %progbits
+	.section .raw_0431, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A5AB0, 0x000128
 	.globl func_080A5BD8
 	.thumb_func
 func_080A5BD8:
 	.incbin "baserom_a4ni.gba", 0x0A5BD8, 0x00013C
-	.section .raw_0438, "ax", %progbits
+	.section .raw_0432, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A5DB8, 0x0000E8
-	.section .raw_0439, "ax", %progbits
+	.section .raw_0433, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A5EB8, 0x000164
-	.section .raw_0440, "ax", %progbits
+	.section .raw_0434, "ax", %progbits
 	.globl func_080A6024
 	.thumb_func
 func_080A6024:
@@ -1974,21 +1923,21 @@ func_080A635C:
 	.thumb_func
 func_080A63B8:
 	.incbin "baserom_a4ni.gba", 0x0A63B8, 0x000068
-	.section .raw_0441, "ax", %progbits
+	.section .raw_0435, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0A645C, 0x0043F4
 	.globl func_080AA850
 	.thumb_func
 func_080AA850:
 	.incbin "baserom_a4ni.gba", 0x0AA850, 0x00004C
-	.section .raw_0442, "ax", %progbits
+	.section .raw_0436, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0AA8F0, 0x000524
-	.section .raw_0443, "ax", %progbits
+	.section .raw_0437, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0AAE44, 0x0000E4
-	.section .raw_0444, "ax", %progbits
+	.section .raw_0438, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0AAFC8, 0x0007C0
-	.section .raw_0445, "ax", %progbits
+	.section .raw_0439, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0AB7A4, 0x0003FC
-	.section .raw_0446, "ax", %progbits
+	.section .raw_0440, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0ABC40, 0x000748
 	.globl func_080AC388
 	.thumb_func
@@ -1998,27 +1947,27 @@ func_080AC388:
 	.thumb_func
 func_080AC85C:
 	.incbin "baserom_a4ni.gba", 0x0AC85C, 0x0010DC
-	.section .raw_0447, "ax", %progbits
+	.section .raw_0441, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0AD9DC, 0x0000A8
-	.section .raw_0448, "ax", %progbits
+	.section .raw_0442, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0ADAFC, 0x000058
-	.section .raw_0449, "ax", %progbits
+	.section .raw_0443, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0ADB84, 0x000018
-	.section .raw_0450, "ax", %progbits
+	.section .raw_0444, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0ADBB4, 0x0000D0
-	.section .raw_0451, "ax", %progbits
+	.section .raw_0445, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0ADCA4, 0x000064
-	.section .raw_0452, "ax", %progbits
+	.section .raw_0446, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0ADD20, 0x000024
-	.section .raw_0453, "ax", %progbits
+	.section .raw_0447, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0ADD78, 0x0001F4
 	.globl func_080ADF6C
 	.thumb_func
 func_080ADF6C:
 	.incbin "baserom_a4ni.gba", 0x0ADF6C, 0x00056C
-	.section .raw_0454, "ax", %progbits
+	.section .raw_0448, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0AE4E4, 0x0001DC
-	.section .raw_0455, "ax", %progbits
+	.section .raw_0449, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0AE6CC, 0x002268
 	.globl func_080B0934
 	.thumb_func
@@ -2028,42 +1977,42 @@ func_080B0934:
 	.thumb_func
 func_080B0970:
 	.incbin "baserom_a4ni.gba", 0x0B0970, 0x003020
-	.section .raw_0456, "ax", %progbits
+	.section .raw_0450, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0B3A28, 0x000180
-	.section .raw_0457, "ax", %progbits
+	.section .raw_0451, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0B3C3C, 0x00003C
-	.section .raw_0458, "ax", %progbits
+	.section .raw_0452, "ax", %progbits
 	.globl func_080B3CC8
 	.thumb_func
 func_080B3CC8:
 	.incbin "baserom_a4ni.gba", 0x0B3CC8, 0x000818
-	.section .raw_0459, "ax", %progbits
+	.section .raw_0453, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0B44EC, 0x0000F8
-	.section .raw_0460, "ax", %progbits
+	.section .raw_0454, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0B469C, 0x004D8C
-	.section .raw_0461, "ax", %progbits
+	.section .raw_0455, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0B9464, 0x000398
-	.section .raw_0462, "ax", %progbits
+	.section .raw_0456, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0B9844, 0x0006C8
-	.section .raw_0463, "ax", %progbits
+	.section .raw_0457, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0B9F64, 0x000240
-	.section .raw_0464, "ax", %progbits
+	.section .raw_0458, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0BA204, 0x002694
-	.section .raw_0465, "ax", %progbits
+	.section .raw_0459, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0BC8FC, 0x00003C
 	.globl func_080BC938
 	.thumb_func
 func_080BC938:
 	.incbin "baserom_a4ni.gba", 0x0BC938, 0x00039C
-	.section .raw_0466, "ax", %progbits
+	.section .raw_0460, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0BCCE0, 0x0001DC
-	.section .raw_0467, "ax", %progbits
+	.section .raw_0461, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0BCEC8, 0x001B6C
-	.section .raw_0468, "ax", %progbits
+	.section .raw_0462, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0BEAD4, 0x001E3C
-	.section .raw_0469, "ax", %progbits
+	.section .raw_0463, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0C09D8, 0x000180
-	.section .raw_0470, "ax", %progbits
+	.section .raw_0464, "ax", %progbits
 	.globl func_080C0B94
 	.thumb_func
 func_080C0B94:
@@ -2072,21 +2021,21 @@ func_080C0B94:
 	.thumb_func
 func_080C0CA4:
 	.incbin "baserom_a4ni.gba", 0x0C0CA4, 0x000078
-	.section .raw_0471, "ax", %progbits
+	.section .raw_0465, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0C0D90, 0x00003C
 	.globl func_080C0DCC
 	.thumb_func
 func_080C0DCC:
 	.incbin "baserom_a4ni.gba", 0x0C0DCC, 0x0004EC
-	.section .raw_0472, "ax", %progbits
+	.section .raw_0466, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0C12C4, 0x0001F8
-	.section .raw_0473, "ax", %progbits
+	.section .raw_0467, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0C14C8, 0x002750
-	.section .raw_0474, "ax", %progbits
+	.section .raw_0468, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0C3D04, 0x003E34
-	.section .raw_0475, "ax", %progbits
+	.section .raw_0469, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0C7B7C, 0x00032C
-	.section .raw_0476, "ax", %progbits
+	.section .raw_0470, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0C7F1C, 0x00003C
 	.globl func_080C7F58
 	.thumb_func
@@ -2096,27 +2045,27 @@ func_080C7F58:
 	.thumb_func
 func_080C8360:
 	.incbin "baserom_a4ni.gba", 0x0C8360, 0x0001F0
-	.section .raw_0477, "ax", %progbits
+	.section .raw_0471, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0C85A0, 0x002154
 	.globl func_080CA6F4
 	.thumb_func
 func_080CA6F4:
 	.incbin "baserom_a4ni.gba", 0x0CA6F4, 0x0004AC
-	.section .raw_0478, "ax", %progbits
+	.section .raw_0472, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0CAC3C, 0x000034
-	.section .raw_0479, "ax", %progbits
+	.section .raw_0473, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0CAC7C, 0x000094
-	.section .raw_0480, "ax", %progbits
+	.section .raw_0474, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0CAD18, 0x000088
-	.section .raw_0481, "ax", %progbits
+	.section .raw_0475, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0CADB4, 0x0001B8
 	.globl func_080CAF6C
 	.thumb_func
 func_080CAF6C:
 	.incbin "baserom_a4ni.gba", 0x0CAF6C, 0x0011C8
-	.section .raw_0482, "ax", %progbits
+	.section .raw_0476, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0CC15C, 0x0005C4
-	.section .raw_0483, "ax", %progbits
+	.section .raw_0477, "ax", %progbits
 	.globl func_080CC728
 	.thumb_func
 func_080CC728:
@@ -2129,7 +2078,7 @@ func_080CCDEC:
 	.thumb_func
 func_080CCE58:
 	.incbin "baserom_a4ni.gba", 0x0CCE58, 0x0006DC
-	.section .raw_0484, "ax", %progbits
+	.section .raw_0478, "ax", %progbits
 	.globl func_080CD578
 	.thumb_func
 func_080CD578:
@@ -2142,7 +2091,7 @@ func_080CD620:
 	.thumb_func
 func_080CD8A0:
 	.incbin "baserom_a4ni.gba", 0x0CD8A0, 0x00050C
-	.section .raw_0485, "ax", %progbits
+	.section .raw_0479, "ax", %progbits
 	.globl func_080CDDD4
 	.thumb_func
 func_080CDDD4:
@@ -2151,9 +2100,9 @@ func_080CDDD4:
 	.thumb_func
 func_080CE120:
 	.incbin "baserom_a4ni.gba", 0x0CE120, 0x000064
-	.section .raw_0486, "ax", %progbits
+	.section .raw_0480, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0CE1C4, 0x0000D0
-	.section .raw_0487, "ax", %progbits
+	.section .raw_0481, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0CE2FC, 0x000214
 	.globl func_080CE510
 	.thumb_func
@@ -2163,28 +2112,28 @@ func_080CE510:
 	.thumb_func
 func_080CE790:
 	.incbin "baserom_a4ni.gba", 0x0CE790, 0x0003CC
-	.section .raw_0488, "ax", %progbits
+	.section .raw_0482, "ax", %progbits
 	.globl func_080CEB80
 	.thumb_func
 func_080CEB80:
 	.incbin "baserom_a4ni.gba", 0x0CEB80, 0x000040
-	.section .raw_0489, "ax", %progbits
+	.section .raw_0483, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0CEC00, 0x000084
-	.section .raw_0490, "ax", %progbits
+	.section .raw_0484, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0CECD0, 0x000018
 	.globl func_080CECE8
 	.thumb_func
 func_080CECE8:
 	.incbin "baserom_a4ni.gba", 0x0CECE8, 0x000368
-	.section .raw_0491, "ax", %progbits
+	.section .raw_0485, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0CF05C, 0x000ACC
-	.section .raw_0492, "ax", %progbits
+	.section .raw_0486, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0CFB5C, 0x000464
 	.globl func_080CFFC0
 	.thumb_func
 func_080CFFC0:
 	.incbin "baserom_a4ni.gba", 0x0CFFC0, 0x000220
-	.section .raw_0493, "ax", %progbits
+	.section .raw_0487, "ax", %progbits
 	.globl func_080D01F8
 	.thumb_func
 func_080D01F8:
@@ -2193,12 +2142,12 @@ func_080D01F8:
 	.thumb_func
 func_080D0260:
 	.incbin "baserom_a4ni.gba", 0x0D0260, 0x000058
-	.section .raw_0494, "ax", %progbits
+	.section .raw_0488, "ax", %progbits
 	.globl func_080D035C
 	.thumb_func
 func_080D035C:
 	.incbin "baserom_a4ni.gba", 0x0D035C, 0x0000E8
-	.section .raw_0495, "ax", %progbits
+	.section .raw_0489, "ax", %progbits
 	.globl func_080D0454
 	.thumb_func
 func_080D0454:
@@ -2211,21 +2160,21 @@ func_080D0558:
 	.thumb_func
 func_080D05DC:
 	.incbin "baserom_a4ni.gba", 0x0D05DC, 0x000068
-	.section .raw_0496, "ax", %progbits
+	.section .raw_0490, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D0704, 0x000350
-	.section .raw_0497, "ax", %progbits
+	.section .raw_0491, "ax", %progbits
 	.globl func_080D0B14
 	.thumb_func
 func_080D0B14:
 	.incbin "baserom_a4ni.gba", 0x0D0B14, 0x000074
-	.section .raw_0498, "ax", %progbits
+	.section .raw_0492, "ax", %progbits
 	.globl func_080D0BA8
 	.thumb_func
 func_080D0BA8:
 	.incbin "baserom_a4ni.gba", 0x0D0BA8, 0x000038
-	.section .raw_0499, "ax", %progbits
+	.section .raw_0493, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D0C68, 0x00004C
-	.section .raw_0500, "ax", %progbits
+	.section .raw_0494, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D0CD4, 0x0001E8
 	.globl func_080D0EBC
 	.thumb_func
@@ -2302,7 +2251,7 @@ func_080D2234:
 	.thumb_func
 func_080D2254:
 	.incbin "baserom_a4ni.gba", 0x0D2254, 0x000078
-	.section .raw_0501, "ax", %progbits
+	.section .raw_0495, "ax", %progbits
 	.globl func_080D22D8
 	.thumb_func
 func_080D22D8:
@@ -2327,12 +2276,12 @@ func_080D23D8:
 	.thumb_func
 func_080D240C:
 	.incbin "baserom_a4ni.gba", 0x0D240C, 0x00002C
-	.section .raw_0502, "ax", %progbits
+	.section .raw_0496, "ax", %progbits
 	.globl func_080D2444
 	.thumb_func
 func_080D2444:
 	.incbin "baserom_a4ni.gba", 0x0D2444, 0x00002C
-	.section .raw_0503, "ax", %progbits
+	.section .raw_0497, "ax", %progbits
 	.globl func_080D2480
 	.thumb_func
 func_080D2480:
@@ -2345,7 +2294,7 @@ func_080D24A0:
 	.thumb_func
 func_080D24C8:
 	.incbin "baserom_a4ni.gba", 0x0D24C8, 0x000164
-	.section .raw_0504, "ax", %progbits
+	.section .raw_0498, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D2654, 0x000288
 	.globl func_080D28DC
 	.thumb_func
@@ -2355,12 +2304,12 @@ func_080D28DC:
 	.thumb_func
 func_080D2958:
 	.incbin "baserom_a4ni.gba", 0x0D2958, 0x00003C
-	.section .raw_0505, "ax", %progbits
+	.section .raw_0499, "ax", %progbits
 	.globl func_080D2A0C
 	.thumb_func
 func_080D2A0C:
 	.incbin "baserom_a4ni.gba", 0x0D2A0C, 0x0000E4
-	.section .raw_0506, "ax", %progbits
+	.section .raw_0500, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D2B30, 0x000728
 	.globl func_080D3258
 	.thumb_func
@@ -2398,15 +2347,15 @@ func_080D3750:
 	.thumb_func
 func_080D3754:
 	.incbin "baserom_a4ni.gba", 0x0D3754, 0x000024
-	.section .raw_0507, "ax", %progbits
+	.section .raw_0501, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D379C, 0x000064
-	.section .raw_0508, "ax", %progbits
+	.section .raw_0502, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D3840, 0x000030
 	.globl func_080D3870
 	.thumb_func
 func_080D3870:
 	.incbin "baserom_a4ni.gba", 0x0D3870, 0x000064
-	.section .raw_0509, "ax", %progbits
+	.section .raw_0503, "ax", %progbits
 	.globl func_080D390C
 	.thumb_func
 func_080D390C:
@@ -2497,33 +2446,33 @@ func_080D3B78:
 	.thumb_func
 strlen:
 	.incbin "baserom_a4ni.gba", 0x0D3B78, 0x000048
-	.section .raw_0510, "ax", %progbits
+	.section .raw_0504, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D3BE8, 0x000078
-	.section .raw_0511, "ax", %progbits
+	.section .raw_0505, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D3C78, 0x00025C
-	.section .raw_0512, "ax", %progbits
+	.section .raw_0506, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D3EF4, 0x00014C
-	.section .raw_0513, "ax", %progbits
+	.section .raw_0507, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D40CC, 0x0003B4
 	.globl func_080D4480
 	.thumb_func
 func_080D4480:
 	.incbin "baserom_a4ni.gba", 0x0D4480, 0x00290C
-	.section .raw_0514, "ax", %progbits
+	.section .raw_0508, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D6DB8, 0x0000E0
-	.section .raw_0515, "ax", %progbits
+	.section .raw_0509, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D6F7C, 0x000790
-	.section .raw_0516, "ax", %progbits
+	.section .raw_0510, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D772C, 0x0000E0
-	.section .raw_0517, "ax", %progbits
+	.section .raw_0511, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D782C, 0x00003C
-	.section .raw_0518, "ax", %progbits
+	.section .raw_0512, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D788C, 0x000030
-	.section .raw_0519, "ax", %progbits
+	.section .raw_0513, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D78F8, 0x0001B4
-	.section .raw_0520, "ax", %progbits
+	.section .raw_0514, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0D7AD4, 0x000030
-	.section .raw_0521, "ax", %progbits
+	.section .raw_0515, "ax", %progbits
 	.globl func_080D7C40
 	.thumb_func
 func_080D7C40:
@@ -2540,138 +2489,138 @@ func_080D7DF4:
 	.thumb_func
 func_080D7E64:
 	.incbin "baserom_a4ni.gba", 0x0D7E64, 0x000068
-	.section .raw_0522, "ax", %progbits
+	.section .raw_0516, "ax", %progbits
 	.globl func_080D7F9C
 	.thumb_func
 func_080D7F9C:
 	.incbin "baserom_a4ni.gba", 0x0D7F9C, 0x003150
-	.section .raw_0523, "ax", %progbits
+	.section .raw_0517, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB1E4, 0x000108
-	.section .raw_0524, "ax", %progbits
+	.section .raw_0518, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB320, 0x00004C
-	.section .raw_0525, "ax", %progbits
+	.section .raw_0519, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB394, 0x000048
-	.section .raw_0526, "ax", %progbits
+	.section .raw_0520, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB404, 0x000048
-	.section .raw_0527, "ax", %progbits
+	.section .raw_0521, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB474, 0x000054
-	.section .raw_0528, "ax", %progbits
+	.section .raw_0522, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB4F0, 0x000050
-	.section .raw_0529, "ax", %progbits
+	.section .raw_0523, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB568, 0x000050
-	.section .raw_0530, "ax", %progbits
+	.section .raw_0524, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB5E0, 0x000050
-	.section .raw_0531, "ax", %progbits
+	.section .raw_0525, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB658, 0x00004C
-	.section .raw_0532, "ax", %progbits
+	.section .raw_0526, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB6CC, 0x000048
-	.section .raw_0533, "ax", %progbits
+	.section .raw_0527, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB73C, 0x000048
-	.section .raw_0534, "ax", %progbits
+	.section .raw_0528, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB7AC, 0x000048
-	.section .raw_0535, "ax", %progbits
+	.section .raw_0529, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB81C, 0x000048
-	.section .raw_0536, "ax", %progbits
+	.section .raw_0530, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB88C, 0x000048
-	.section .raw_0537, "ax", %progbits
+	.section .raw_0531, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB8FC, 0x000048
-	.section .raw_0538, "ax", %progbits
+	.section .raw_0532, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB96C, 0x000048
-	.section .raw_0539, "ax", %progbits
+	.section .raw_0533, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DB9DC, 0x000048
-	.section .raw_0540, "ax", %progbits
+	.section .raw_0534, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBA4C, 0x000048
-	.section .raw_0541, "ax", %progbits
+	.section .raw_0535, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBABC, 0x000048
-	.section .raw_0542, "ax", %progbits
+	.section .raw_0536, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBB2C, 0x000048
-	.section .raw_0543, "ax", %progbits
+	.section .raw_0537, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBB9C, 0x000048
-	.section .raw_0544, "ax", %progbits
+	.section .raw_0538, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBC0C, 0x000044
-	.section .raw_0545, "ax", %progbits
+	.section .raw_0539, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBC78, 0x000048
-	.section .raw_0546, "ax", %progbits
+	.section .raw_0540, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBCE8, 0x000048
-	.section .raw_0547, "ax", %progbits
+	.section .raw_0541, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBD58, 0x000048
-	.section .raw_0548, "ax", %progbits
+	.section .raw_0542, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBDC8, 0x000048
-	.section .raw_0549, "ax", %progbits
+	.section .raw_0543, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBE38, 0x000048
-	.section .raw_0550, "ax", %progbits
+	.section .raw_0544, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBEA8, 0x000048
-	.section .raw_0551, "ax", %progbits
+	.section .raw_0545, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBF18, 0x000048
-	.section .raw_0552, "ax", %progbits
+	.section .raw_0546, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBF88, 0x000048
-	.section .raw_0553, "ax", %progbits
+	.section .raw_0547, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DBFF8, 0x000048
-	.section .raw_0554, "ax", %progbits
+	.section .raw_0548, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DC068, 0x000058
-	.section .raw_0555, "ax", %progbits
+	.section .raw_0549, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DC0E8, 0x000048
-	.section .raw_0556, "ax", %progbits
+	.section .raw_0550, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DC158, 0x000048
-	.section .raw_0557, "ax", %progbits
+	.section .raw_0551, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DC1D4, 0x000048
-	.section .raw_0558, "ax", %progbits
+	.section .raw_0552, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DC244, 0x000044
-	.section .raw_0559, "ax", %progbits
+	.section .raw_0553, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DC2B4, 0x000150
-	.section .raw_0560, "ax", %progbits
+	.section .raw_0554, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DC42C, 0x000048
-	.section .raw_0561, "ax", %progbits
+	.section .raw_0555, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DC49C, 0x000048
-	.section .raw_0562, "ax", %progbits
+	.section .raw_0556, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DC50C, 0x000048
-	.section .raw_0563, "ax", %progbits
+	.section .raw_0557, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DC67C, 0x000074
-	.section .raw_0564, "ax", %progbits
+	.section .raw_0558, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DC764, 0x000068
-	.section .raw_0565, "ax", %progbits
+	.section .raw_0559, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DC840, 0x000050
-	.section .raw_0566, "ax", %progbits
+	.section .raw_0560, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DCB7C, 0x0002E4
-	.section .raw_0567, "ax", %progbits
+	.section .raw_0561, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DCF4C, 0x000080
-	.section .raw_0568, "ax", %progbits
+	.section .raw_0562, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DCFE0, 0x0003C8
-	.section .raw_0569, "ax", %progbits
+	.section .raw_0563, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DD460, 0x000084
-	.section .raw_0570, "ax", %progbits
+	.section .raw_0564, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DD540, 0x000048
-	.section .raw_0571, "ax", %progbits
+	.section .raw_0565, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DD5E4, 0x0001A4
-	.section .raw_0572, "ax", %progbits
+	.section .raw_0566, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DD7E4, 0x00007C
-	.section .raw_0573, "ax", %progbits
+	.section .raw_0567, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DD8BC, 0x00007C
-	.section .raw_0574, "ax", %progbits
+	.section .raw_0568, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DD944, 0x0002D4
-	.section .raw_0575, "ax", %progbits
+	.section .raw_0569, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DDC78, 0x0001F0
-	.section .raw_0576, "ax", %progbits
+	.section .raw_0570, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DDEC4, 0x000048
-	.section .raw_0577, "ax", %progbits
+	.section .raw_0571, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DDF68, 0x000048
-	.section .raw_0578, "ax", %progbits
+	.section .raw_0572, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DE00C, 0x000044
-	.section .raw_0579, "ax", %progbits
+	.section .raw_0573, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DE0AC, 0x00007C
-	.section .raw_0580, "ax", %progbits
+	.section .raw_0574, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DE134, 0x000050
-	.section .raw_0581, "ax", %progbits
+	.section .raw_0575, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DE1B4, 0x00006C
-	.section .raw_0582, "ax", %progbits
+	.section .raw_0576, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0DE298, 0x002670
 	.globl func_080E0908
 	.thumb_func
 func_080E0908:
 	.incbin "baserom_a4ni.gba", 0x0E0908, 0x0000A8
-	.section .raw_0583, "ax", %progbits
+	.section .raw_0577, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E0A08, 0x000074
-	.section .raw_0584, "ax", %progbits
+	.section .raw_0578, "ax", %progbits
 	.globl func_080E0A94
 	.thumb_func
 func_080E0A94:
@@ -2680,36 +2629,36 @@ func_080E0A94:
 	.thumb_func
 func_080E0C38:
 	.incbin "baserom_a4ni.gba", 0x0E0C38, 0x000118
-	.section .raw_0585, "ax", %progbits
+	.section .raw_0579, "ax", %progbits
 	.globl func_080E0D70
 	.thumb_func
 func_080E0D70:
 	.incbin "baserom_a4ni.gba", 0x0E0D70, 0x000180
-	.section .raw_0586, "ax", %progbits
+	.section .raw_0580, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E0F48, 0x0000D0
-	.section .raw_0587, "ax", %progbits
+	.section .raw_0581, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E105C, 0x000084
-	.section .raw_0588, "ax", %progbits
+	.section .raw_0582, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E10F0, 0x000008
-	.section .raw_0589, "ax", %progbits
+	.section .raw_0583, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E1118, 0x000010
-	.section .raw_0590, "ax", %progbits
+	.section .raw_0584, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E1148, 0x000044
-	.section .raw_0591, "ax", %progbits
+	.section .raw_0585, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E11EC, 0x0002AC
-	.section .raw_0592, "ax", %progbits
+	.section .raw_0586, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E14B8, 0x00036C
-	.section .raw_0593, "ax", %progbits
+	.section .raw_0587, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E1A70, 0x00031C
-	.section .raw_0594, "ax", %progbits
+	.section .raw_0588, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E1DD4, 0x0001D8
-	.section .raw_0595, "ax", %progbits
+	.section .raw_0589, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E2018, 0x0000A8
-	.section .raw_0596, "ax", %progbits
+	.section .raw_0590, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E211C, 0x000054
-	.section .raw_0597, "ax", %progbits
+	.section .raw_0591, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E21E0, 0x00097C
-	.section .raw_0598, "ax", %progbits
+	.section .raw_0592, "ax", %progbits
 	.globl func_080E2BB4
 	.thumb_func
 func_080E2BB4:
@@ -2718,46 +2667,46 @@ func_080E2BB4:
 	.thumb_func
 func_080E2DC8:
 	.incbin "baserom_a4ni.gba", 0x0E2DC8, 0x00006C
-	.section .raw_0599, "ax", %progbits
+	.section .raw_0593, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E2EA4, 0x00052C
-	.section .raw_0600, "ax", %progbits
+	.section .raw_0594, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E3494, 0x000048
-	.section .raw_0601, "ax", %progbits
+	.section .raw_0595, "ax", %progbits
 	.globl func_080E3504
 	.thumb_func
 func_080E3504:
 	.incbin "baserom_a4ni.gba", 0x0E3504, 0x0000D8
-	.section .raw_0602, "ax", %progbits
+	.section .raw_0596, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E36B4, 0x00007C
-	.section .raw_0603, "ax", %progbits
+	.section .raw_0597, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E3798, 0x000004
-	.section .raw_0604, "ax", %progbits
+	.section .raw_0598, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E37DC, 0x00007C
-	.section .raw_0605, "ax", %progbits
+	.section .raw_0599, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E3874, 0x00009C
-	.section .raw_0606, "ax", %progbits
+	.section .raw_0600, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E3938, 0x00010C
-	.section .raw_0607, "ax", %progbits
+	.section .raw_0601, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E3A9C, 0x0000C4
-	.section .raw_0608, "ax", %progbits
+	.section .raw_0602, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E3B80, 0x0000BC
-	.section .raw_0609, "ax", %progbits
+	.section .raw_0603, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E3DB4, 0x0000E8
 	.globl func_080E3E9C
 	.thumb_func
 func_080E3E9C:
 	.incbin "baserom_a4ni.gba", 0x0E3E9C, 0x0002F4
-	.section .raw_0610, "ax", %progbits
+	.section .raw_0604, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E41B0, 0x000038
-	.section .raw_0611, "ax", %progbits
+	.section .raw_0605, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E4244, 0x000274
-	.section .raw_0612, "ax", %progbits
+	.section .raw_0606, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E4564, 0x000EB4
-	.section .raw_0613, "ax", %progbits
+	.section .raw_0607, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E542C, 0x000098
-	.section .raw_0614, "ax", %progbits
+	.section .raw_0608, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E54F0, 0x00032C
-	.section .raw_0615, "ax", %progbits
+	.section .raw_0609, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E586C, 0x000154
-	.section .raw_0616, "ax", %progbits
+	.section .raw_0610, "ax", %progbits
 	.incbin "baserom_a4ni.gba", 0x0E59CC, 0x71A634

@@ -6,16 +6,21 @@ Proyek **matching decompilation** ke bahasa C untuk *Harvest Moon: Friends of Mi
 
 ## Status Saat Ini
 - **Verifikasi Build:** `make -j4 compare` → **`hm_fomt_a4ni.gba: OK`** (100% byte-identical, SHA-1: `93b9651e1718a6108b4438ec809931c7d12bca2d`)
-- **Total Fungsi C Aktif:** **`1,640` fungsi** (`1,451` auto-matched di `src/matched/` + **`189` fungsi bernama** di `31` file `src/*.c`) = **`56,324 B`** (`6.51%` kode)
-- **Cakupan `symbol_map`:** **`1,580 / 3,454` (`45.74%`)**
+- **Total Fungsi C Aktif:** **`1,665` fungsi** (`1,437` auto-matched di `src/matched/` + **`228` fungsi bernama** di `37` file `src/*.c`) = **`57,156 B`** (`6.60%` kode)
+- **Cakupan `symbol_map`:** **`1,596 / 3,454` (`46.21%`)**
 - **Domain Gameplay Inti:**
+  - `Chicken` (Ayam): **`7 / 7` (`100.0%`)** 🎉
+  - `Cow` (Sapi): **`7 / 7` (`100.0%`)** 🎉
   - `FarmHouse` (Rumah, Dapur & Perabot): **`26 / 29` (`89.7%`)**
   - `ShippingBin` (Kotak Penjualan): **`7 / 8` (`87.5%`)**
+  - `Sheep` (Domba): **`7 / 8` (`87.5%`)**
   - `Barn` (Kandang Sapi & Domba): **`44 / 51` (`86.3%`)**
   - `Coop` (Kandang Ayam & Inkubator): **`30 / 35` (`85.7%`)**
   - `ToolStack` (Tumpukan Alat/Benih): **`5 / 7` (`71.4%`)**
   - `farmer` (Stat Pemain & ToolStat): **`39 / 55` (`70.9%`)**
+  - `BarnAnimal` (Induk Sapi/Domba): **`4 / 6` (`66.7%`)**
   - `FieldPlot` (Lahan & Tanaman): **`13 / 22` (`59.1%`)**
+  - `Animal` (Kelas Dasar Hewan): **`5 / 9` (`55.6%`)**
 
 Lihat detail lengkap setiap file & alamat ROM di [`PROGRESS.md`](PROGRESS.md).
 
