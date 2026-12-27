@@ -29,7 +29,7 @@ C_OBJS    := $(C_SRCS:src/%.c=build/src/%.o)
 -include matched.mk
 ALL_OBJS  := $(ASM_OBJS) $(C_OBJS) $(MATCHED_OBJS)
 
-.PHONY: all compare split match promote clean
+.PHONY: all compare split match promote mod-build clean
 
 all: $(ROM)
 
@@ -62,6 +62,10 @@ compare: $(ROM)
 
 match:
 	python3 tools/match_fio_batch.py 1907
+
+MOD_SRC ?= mods_c/example_shiftable.c
+mod-build: $(ROM)
+	python3 tools/build_mod.py $(MOD_SRC) --base $(ROM)
 
 clean:
 	rm -rf build $(ROM)

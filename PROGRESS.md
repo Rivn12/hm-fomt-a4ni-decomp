@@ -125,9 +125,10 @@ Fungsi yang belum dipromosikan tetap di-link dari byte ROM asli (tanpa pemalsuan
 
 ---
 
-## Rencana Lanjutan (Langkah 8 — Gerbang Mod Konten Baru!)
-1. Bangun target **`make mod-build` (*shiftable C build*)** yang bisa memindahkan fungsi C yang diperbesar ke *free ROM tail* (`0x0875C244..0x08800000`, `671 KB` kosong!) otomatis via veneer THUMB, sehingga kita bebas menambah kode/fitur/spesies baru di `src/*.c` tanpa terikat batas ukuran byte ROM asli!
-2. Lanjutkan decompile **`Fridge`/`Shelf`** & **`held_item`**.
+## Shiftable C Mod Build (`tools/build_mod.py` & `make mod-build`)
+- **Area kode mod bebas:** `0x08780000..0x08800000` (`512 KB` kosong `0xFF`, terpisah dari area patch IPS `0x0875C244..0x0877FFFF` sehingga tidak bentrok dengan HUD v7, Waktu Santai, maupun Nuansa ID).
+- **Mekanisme hook:** trampoline THUMB register-safe (`16 B` pada alamat kelipatan 4, `14 B` pada kelipatan 2) yang menjaga seluruh register argumen `r0..r3` dan `lr`.
+- **Contoh terverifikasi:** [`mods_c/example_shiftable.c`](mods_c/example_shiftable.c) (`hook_Cow_DayUpdate`, `40 B` payload di `0x08780000`, `74 B` IPS, 0 overlap dengan HUD v7, lolos boot test mGBA WASM 120 frame).
 
 ## Cara Build & Verifikasi
 ```bash
@@ -135,4 +136,5 @@ cd /home/antigravity/hm-fomt-decomp/decomp_a4ni
 make match        # scan 1,907 kandidat pure-C dengan pret/agbcc
 make promote      # promosikan semua EXACT_MATCH + 40 unit manual (255 fungsi bernama)
 make -j4 compare  # compile 1,689 fungsi C + link + verifikasi SHA-1 byte-identical
+make mod-build    # compile mod C shiftable ke 0x08780000+ dan hasilkan .gba + .ips
 ```
