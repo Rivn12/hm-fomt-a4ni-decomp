@@ -1,0 +1,11 @@
+#include "types.h"
+#define TRUE 1
+#define FALSE 0
+#define true 1
+#define false 0
+#define NULL ((void *)0)
+extern u32 func_0801FE20();
+void func_080DCFCC(int arg0) {
+  func_0801FE20();
+  *(u8 *)(arg0 + 0x1c) = 0;
+}

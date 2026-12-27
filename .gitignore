@@ -1,0 +1,18 @@
+# Never commit copyrighted ROMs, saves, slices, or build outputs!
+*.gba
+*.sav
+*.state
+*.apk
+baserom_a4ni.gba
+hm_fomt_a4ni.gba
+baserom_slices/
+build/
+tools/agbcc/
+tools/bin/
+**/__pycache__/
+*.pyc
+*.o
+*.elf
+*.map
+*.bin
+*.i
