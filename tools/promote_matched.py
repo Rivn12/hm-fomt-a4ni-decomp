@@ -577,6 +577,59 @@ MANUAL_MATCHES = [
             "func_0809BFB4": "Sheep_DayUpdate",
         },
     },
+    # --- Pet & Dog (2 files, 19 contiguous functions, 452 B) ---
+    {
+        "name": "Pet_All",
+        "addr": 0x0809B32C, "end": 0x0809B454,
+        "obj": "build/src/pet.o", "c_file": "src/pet.c",
+        "module": "05_cutscene_dialogue.c", "funcs": 10,
+        "aliases": {
+            "func_0809B32C": "Pet_Ctor",
+            "func_0809B350": "Pet_CtorDefault",
+            "func_0809B374": "Pet_GetAdequacy",
+            "func_0809B378": "Pet_WasPlayedToday",
+            "func_0809B380": "Pet_WasHeldToday",
+            "func_0809B388": "Pet_AddAdequacy",
+            "func_0809B3A4": "Pet_SubtractAdequacy",
+            "func_0809B3B0": "Pet_SetPlayedToday",
+            "func_0809B3BC": "Pet_SetHeldToday",
+            "func_0809B3C8": "Pet_DayUpdate",
+        },
+    },
+    {
+        "name": "Dog_Tail",
+        "addr": 0x0809BB34, "end": 0x0809BBD0,
+        "obj": "build/src/dog.o", "c_file": "src/dog.c",
+        "module": "05_cutscene_dialogue.c", "funcs": 9,
+        "aliases": {
+            "func_0809BB34": "Dog_GetGrowthStage",
+            "func_0809BB48": "Dog_SetLocation0",
+            "func_0809BB54": "Dog_SetLocation1",
+            "func_0809BB64": "Dog_SetLocation2",
+            "func_0809BB70": "Dog_SetLocation3",
+            "func_0809BB80": "Dog_SetLocation4",
+            "func_0809BB8C": "Dog_SetLocation5",
+            "func_0809BB9C": "Dog_SetLocation6",
+            "func_0809BBA8": "Dog_DayUpdate",
+        },
+    },
+    # --- RucksackItem (1 file, 8 contiguous functions, 364 B — 100% complete!) ---
+    {
+        "name": "RucksackItem_All",
+        "addr": 0x0800F004, "end": 0x0800F170,
+        "obj": "build/src/rucksack_item.o", "c_file": "src/rucksack_item.c",
+        "module": "02_graphics_tilemap_oam.c", "funcs": 8,
+        "aliases": {
+            "func_0800F004": "RucksackItem_CtorFood",
+            "func_0800F040": "RucksackItem_CtorArticle",
+            "func_0800F06C": "RucksackItem_IsEmpty",
+            "func_0800F09C": "RucksackItem_IsArticle",
+            "func_0800F0A4": "RucksackItem_GetFood",
+            "func_0800F0E8": "RucksackItem_GetArticle",
+            "func_0800F11C": "RucksackItem_IsWrapped",
+            "func_0800F124": "RucksackItem_TryWrap",
+        },
+    },
 ]
 
 FUNC_REF_RE = re.compile(r"\b(func_([0-9A-F]{8}))\b")

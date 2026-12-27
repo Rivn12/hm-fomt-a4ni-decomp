@@ -107,4 +107,48 @@ u32 Sheep_CanBeMadePregnant(const SheepObj *s);
 u32 Sheep_ConsumeProduct(SheepObj *s);
 void Sheep_DayUpdate(SheepObj *s);
 
+typedef struct Pet {
+    Animal base;          /* +0x00..+0x1B */
+    u8 adequacy;          /* +0x1C (0..250) */
+    u8 played_today : 1;  /* +0x1D bit 0 */
+    u8 held_today   : 1;  /* +0x1D bit 1 */
+    u8 pad1D        : 6;
+    u8 pad1E[2];
+} Pet;                    /* sizeof = 0x20 (32 B) */
+
+typedef struct DogObj {
+    Pet base;             /* +0x00..+0x1F */
+    u32 location_type;    /* +0x20 */
+    u32 location_data0;   /* +0x24 */
+    u32 location_data1;   /* +0x28 */
+    u8 unk2C;             /* +0x2C */
+    u8 unk2D_lo     : 2;  /* +0x2D bits 0..1 */
+    u8 tricks_today : 3;  /* +0x2D bits 2..4 (0x1C) */
+    u8 unk2D_hi     : 3;  /* +0x2D bits 5..7 */
+    u8 pad2E[2];
+} DogObj;
+
+/* Pet (0x0809B32C..0x0809B454) */
+Pet *Pet_Ctor(Pet *p, const void *a1, u32 a2, u32 a3);
+Pet *Pet_CtorDefault(Pet *p);
+u32 Pet_GetAdequacy(const Pet *p);
+u32 Pet_WasPlayedToday(const Pet *p);
+u32 Pet_WasHeldToday(const Pet *p);
+void Pet_AddAdequacy(Pet *p, s32 delta);
+void Pet_SubtractAdequacy(Pet *p, s32 delta);
+void Pet_SetPlayedToday(Pet *p);
+void Pet_SetHeldToday(Pet *p);
+void Pet_DayUpdate(Pet *p, u8 interacted);
+
+/* Dog (0x0809BB34..0x0809BBD0) */
+u32 Dog_GetGrowthStage(const DogObj *d);
+void Dog_SetLocation0(DogObj *d, const u32 *pos);
+void Dog_SetLocation1(DogObj *d, const u32 *pos);
+void Dog_SetLocation2(DogObj *d, const u32 *pos);
+void Dog_SetLocation3(DogObj *d, const u32 *pos);
+void Dog_SetLocation4(DogObj *d, const u32 *pos);
+void Dog_SetLocation5(DogObj *d, const u32 *pos);
+void Dog_SetLocation6(DogObj *d, const u32 *pos);
+void Dog_DayUpdate(DogObj *d);
+
 #endif /* GUARD_ANIMALS_H */

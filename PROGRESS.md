@@ -8,37 +8,40 @@
 
 ---
 
-## Ringkasan Progres (Langkah 6 Selesai ✅ — `Chicken` & `Cow` 100%!)
+## Ringkasan Progres (Langkah 7 Selesai ✅ — 4 Domain 100% Lengkap!)
 
-| Metrik | Langkah 5A | Langkah 5B | Langkah 6 (Sekarang) |
+| Metrik | Langkah 5B | Langkah 6 | Langkah 7 (Sekarang) |
 | :--- | ---: | ---: | ---: |
-| **Total fungsi C aktif di-link (`make compare`)** | `1,583` | `1,640` | **`1,665`** *(+25 net fungsi live C)* |
-| **Cakupan fungsi `symbol_map` (`3,454`)** | `44.99%` | `45.74%` | **`1,596 / 3,454` (`46.21%`)** *(+69 fungsi leaf di luar `symbol_map`)* |
-| **Byte kode C aktif di-link (incl. align pad)** | `55,148 B` (`6.37%`) | `56,324 B` (`6.51%`) | **`57,156 B` (`6.60%`)** *(+832 B)* |
-| **Auto-matched (`src/matched/*.c`)** | `1,462` | `1,451` | **`1,437`** *(14 dipromosikan ke file bernama)* |
-| **Hand-matched bernama (`src/*.c`)** | `121` *(25 file)* | `189` *(31 file)* | **`228` *(37 file C bersih, `7,196 B`)*** |
+| **Total fungsi C aktif di-link (`make compare`)** | `1,640` | `1,665` | **`1,689`** *(+24 net fungsi live C)* |
+| **Cakupan fungsi `symbol_map` (`3,454`)** | `45.74%` | `46.21%` | **`1,606 / 3,454` (`46.50%`)** *(+83 fungsi leaf di luar `symbol_map`)* |
+| **Byte kode C aktif di-link (incl. align pad)** | `56,324 B` (`6.51%`) | `57,156 B` (`6.60%`) | **`57,912 B` (`6.69%`)** *(+756 B)* |
+| **Auto-matched (`src/matched/*.c`)** | `1,451` | `1,437` | **`1,434`** *(3 dipromosikan ke file bernama)* |
+| **Hand-matched bernama (`src/*.c`)** | `189` *(31 file)* | `228` *(37 file)* | **`255` *(40 file C bersih, `8,012 B`)*** |
 | **Runtime helpers terpetakan** | `21` | `21` | **`21`** (`_call_via_r0..r13` + `__divsi3`/`__modsi3`/`__udivsi3`/`__umodsi3`/`rand`/`memcpy`/`strlen`) |
-| **Alias linker `PROVIDE()` aktif** | `121` | `189` | **`228`** |
+| **Alias linker `PROVIDE()` aktif** | `189` | `228` | **`255`** |
 
 ### Progres Domain Gameplay Inti (`symbol_map`)
-| Domain | Sebelumnya | Sekarang (Langkah 6) | Catatan |
+| Domain | Sebelumnya | Sekarang (Langkah 7) | Catatan |
 | :--- | ---: | ---: | :--- |
-| **`Chicken` (Ayam)** | `4 / 7` (`57.1%`) | **`7 / 7` (`100.0%`)** 🎉 | **100% LENGKAP! (+2 leaf = 9 fungsi live C, `228 B`)** |
-| **`Cow` (Sapi)** | `5 / 7` (`71.4%`) | **`7 / 7` (`100.0%`)** 🎉 | **100% LENGKAP! (+1 leaf = 8 fungsi live C, `332 B`)** |
+| **`Chicken` (Ayam)** | `7 / 7` (`100.0%`) | **`7 / 7` (`100.0%`)** 🎉 | 100% lengkap (+2 leaf = 9 fungsi live C, `228 B`) |
+| **`Cow` (Sapi)** | `7 / 7` (`100.0%`) | **`7 / 7` (`100.0%`)** 🎉 | 100% lengkap (+1 leaf = 8 fungsi live C, `332 B`) |
+| **`Pet` (Peliharaan)** | `2 / 5` (`40.0%`) | **`5 / 5` (`100.0%`)** 🎉 | **100% LENGKAP! (+5 leaf = 10 fungsi live C, `296 B`)** |
+| **`RucksackItem` (Item Tas & Bungkus Kado)** | `0 / 6` (`0.0%`) | **`6 / 6` (`100.0%`)** 🎉 | **100% LENGKAP! (+2 leaf = 8 fungsi live C, `364 B`)** |
 | **`FarmHouse` (Rumah, Dapur & Perabot)** | `26 / 29` (`89.7%`) | **`26 / 29` (`89.7%`)** | +27 fungsi leaf tambahan (`53` fungsi FarmHouse live di C, `988 B`) |
 | **`ShippingBin` (Kotak Penjualan)** | `7 / 8` (`87.5%`) | **`7 / 8` (`87.5%`)** | +7 fungsi entry/leaf tambahan (`14` fungsi ShippingBin live di C, `464 B`) |
-| **`Sheep` (Domba)** | `3 / 8` (`37.5%`) | **`7 / 8` (`87.5%`)** | 7 fungsi live C (`316 B`), termasuk peluang 1/255 X-Wool |
+| **`Sheep` (Domba)** | `7 / 8` (`87.5%`) | **`7 / 8` (`87.5%`)** | 7 fungsi live C (`316 B`), termasuk peluang 1/255 X-Wool |
 | **`Barn` (Kandang Sapi & Domba)** | `44 / 51` (`86.3%`) | **`44 / 51` (`86.3%`)** | +14 fungsi leaf tambahan (`58` fungsi Barn live di C) |
 | **`Coop` (Kandang Ayam & Inkubator)** | `30 / 35` (`85.7%`) | **`30 / 35` (`85.7%`)** | +11 fungsi leaf tambahan (`41` fungsi Coop live di C) |
 | **`ToolStack` (Tumpukan Alat/Benih)** | `5 / 7` (`71.4%`) | **`5 / 7` (`71.4%`)** | `ToolStack_SubtractAmount` 0-diff |
 | **`farmer` (Stat Pemain & ToolStat)** | `39 / 55` (`70.9%`) | **`39 / 55` (`70.9%`)** | `Farmer` `+0x00..+0x52` & `ToolStat` terpetakan penuh |
-| **`BarnAnimal` (Induk Sapi/Domba)** | `1 / 6` (`16.7%`) | **`4 / 6` (`66.7%`)** | +6 leaf tambahan (`10` fungsi live C, `280 B`) |
+| **`BarnAnimal` (Induk Sapi/Domba)** | `4 / 6` (`66.7%`) | **`4 / 6` (`66.7%`)** | +6 leaf tambahan (`10` fungsi live C, `280 B`) |
 | **`FieldPlot` (Lahan & Tanaman)** | `13 / 22` (`59.1%`) | **`13 / 22` (`59.1%`)** | +14 fungsi live C (`1,028 B`), `struct FieldPlot` 4B terverifikasi penuh |
-| **`Animal` (Kelas Dasar Hewan)** | `1 / 9` (`11.1%`) | **`5 / 9` (`55.6%`)** | `SetBrushed`, `SetTalkedTo`, `Add/SubtractAffection`, `DayUpdate` (`180 B`) |
+| **`Animal` (Kelas Dasar Hewan)** | `5 / 9` (`55.6%`) | **`5 / 9` (`55.6%`)** | `SetBrushed`, `SetTalkedTo`, `Add/SubtractAffection`, `DayUpdate` (`180 B`) |
+| **`Dog` (Anjing)** | `1 / 4` (`25.0%`) | **`2 / 4` (`50.0%`)** | +7 leaf lokasi (`9` fungsi live C, `156 B`) |
 
 ---
 
-## Daftar 37 File C Bernama yang Sudah 100% Byte-Match (`0` Diff)
+## Daftar 40 File C Bernama yang Sudah 100% Byte-Match (`0` Diff)
 
 ### 1. Coop — 9 File (`33` fungsi bernama, `1,148 B`, header [`include/livestock.h`](include/livestock.h))
 | File | Rentang ROM | Ukuran | Fungsi |
@@ -94,16 +97,19 @@
 | [`src/farm_house_core.c`](src/farm_house_core.c) | `0x0800C024..0x0800C194` | `368 B` | `FarmHouse_UpgradeHouseLevel`, `FarmHouse_GetFridge`, `FarmHouse_GetShelf`, `FarmHouse_GetRecordPlayer`, `FarmHouse_SetWindowStyle`, `FarmHouse_SetMailboxStyle`, `FarmHouse_SetDoghouseStyle`, `FarmHouse_AddBathroom`, `FarmHouse_AddFridge`, `FarmHouse_AddShelf`, `FarmHouse_AddRecordPlayer`, `FarmHouse_AddLargeBed`, `FarmHouse_AddCarpet` |
 | [`src/farm_house_kitchen.c`](src/farm_house_kitchen.c) | `0x0800C22C..0x0800C390` | `356 B` | `FarmHouse_AddClock`, `FarmHouse_AddMirror`, `FarmHouse_AddStocking`, `FarmHouse_ClearStockingAndUnk`, `FarmHouse_LightFireplace`, `FarmHouse_AddKitchen`, + 8 alat masak (`Knife`..`SeasoningSet`), `FarmHouse_SetStockingArticleId` |
 
-### 7. ToolStack — 1 File (`1` fungsi bernama, `28 B`, header [`include/tool.h`](include/tool.h))
+### 7. Inventory (`ToolStack` & `RucksackItem`) — 2 File (`9` fungsi bernama, `392 B`, headers [`include/tool.h`](include/tool.h), [`include/rucksack.h`](include/rucksack.h))
 | File | Rentang ROM | Ukuran | Fungsi |
 | :--- | :--- | ---: | :--- |
 | [`src/tool_stack.c`](src/tool_stack.c) | `0x0800DC8C..0x0800DCA8` | `28 B` | `ToolStack_SubtractAmount` |
+| [`src/rucksack_item.c`](src/rucksack_item.c) | `0x0800F004..0x0800F170` | `364 B` | **100% RucksackItem:** `RucksackItem_CtorFood`, `RucksackItem_CtorArticle`, `RucksackItem_IsEmpty`, `RucksackItem_IsArticle`, `RucksackItem_GetFood`, `RucksackItem_GetArticle`, `RucksackItem_IsWrapped`, `RucksackItem_TryWrap` |
 
-### 8. Animal Hierarchy (`Animal`, `BarnAnimal`, `Chicken`, `Cow`, `Sheep`) — 6 File (`39` fungsi bernama, `1,336 B`, header [`include/animals.h`](include/animals.h))
+### 8. Animal Hierarchy (`Animal`, `Pet`, `Dog`, `BarnAnimal`, `Chicken`, `Cow`, `Sheep`) — 8 File (`58` fungsi bernama, `1,788 B`, header [`include/animals.h`](include/animals.h))
 | File | Rentang ROM | Ukuran | Fungsi |
 | :--- | :--- | ---: | :--- |
 | [`src/animal_core.c`](src/animal_core.c) | `0x0809B278..0x0809B32C` | `180 B` | `Animal_SetBrushed`, `Animal_SetTalkedTo`, `Animal_AddAffection`, `Animal_SubtractAffection`, `Animal_DayUpdate` |
+| [`src/pet.c`](src/pet.c) | `0x0809B32C..0x0809B454` | `296 B` | **100% Pet:** `Pet_Ctor`, `Pet_CtorDefault`, `Pet_GetAdequacy`, `Pet_WasPlayedToday`, `Pet_WasHeldToday`, `Pet_AddAdequacy`, `Pet_SubtractAdequacy`, `Pet_SetPlayedToday`, `Pet_SetHeldToday`, `Pet_DayUpdate` |
 | [`src/barn_animal.c`](src/barn_animal.c) | `0x0809B8BC..0x0809B9D4` | `280 B` | `BarnAnimal_GetDaysPregnant`, `BarnAnimal_GetDaysPregnantHealthy`, `BarnAnimal_SetFed`, `BarnAnimal_StartPregnancy`, `BarnAnimal_EndPregnancy`, `BarnAnimal_SetLocation0..3`, `BarnAnimal_DayUpdate` |
+| [`src/dog.c`](src/dog.c) | `0x0809BB34..0x0809BBD0` | `156 B` | `Dog_GetGrowthStage`, `Dog_SetLocation0..6`, `Dog_DayUpdate` |
 | [`src/chicken.c`](src/chicken.c) | `0x0809BC64..0x0809BD48` | `228 B` | **100% Chicken:** `Chicken_Ctor`, `Chicken_CtorDefault`, `Chicken_GetGrowthStage`, `Chicken_CanLayEgg`, `Chicken_SetFed`, `Chicken_ConsumeProduct`, `Chicken_SetLocation0..1`, `Chicken_DayUpdate` |
 | [`src/cow.c`](src/cow.c) | `0x0809BD48..0x0809BE94` | `332 B` | **100% Cow:** `Cow_Ctor`, `Cow_CtorDefault`, `Cow_GetGrowthStage`, `Cow_CanBeMilked`, `Cow_CanBeMadePregnant`, `Cow_IsMilkedToday`, `Cow_ConsumeProduct`, `Cow_DayUpdate` |
 | [`src/sheep_core.c`](src/sheep_core.c) | `0x0809BE94..0x0809BF00` | `108 B` | `Sheep_Ctor`, `Sheep_CtorDefault`, `Sheep_GetGrowthStage` |
@@ -115,18 +121,18 @@
 Fungsi yang belum dipromosikan tetap di-link dari byte ROM asli (tanpa pemalsuan `.byte`/asm):
 - **Coop (5 sisa di `symbol_map`):** `Coop_Ctor` (`0x0800C450`, 260B), `Coop_DayUpdate` (`0x0800C9EC`, 400B), `Coop_AttemptHatch` (`0x0800CBCC`, 224B), `CoopSlot_Remove` (`0x0800CD20`, 24B — `and r0, r1` vs `and r1, r0` ciri `cc1plus`), `Livestock_CopyCtor` (`0x080D7C40`, 188B — exact 188B tetapi swap `r4`/`r5` ciri `cc1plus`).
 - **Barn (7 sisa di `symbol_map`):** `Barn_Ctor` (`0x0800CDBC`, 156B — exact 156B, selisih 9B urutan register `std::fill_n`), `Barn_RemoveAndRememberUnk` (`0x0800D4D4`, 220B), `Barn_DayUpdate` (`0x0800D5B0`, 604B), `Barn_AttemptBirth` (`0x0800D8A8`, 364B), `BarnSlot_InsertSheep` (`0x0800DAE4`, 48B — exact 48B, selisih 1 `movs r0, #1` `cc1plus`), `BarnSlot_Remove` (`0x0800DB14`, 24B — `cc1plus`), `Barn_CountPregnant` (`0x080869A0`, 104B — exact 104B, swap `r6`/`r7`).
-- **Catatan struktur:** seluruh layout `struct Coop`, `struct Barn`, `struct BarnSlot`, `struct Animal`, `struct BarnAnimal`, `struct ChickenObj`, `struct CowObj`, `struct SheepObj`, `struct Farmer`, `struct FieldPlot`, `struct ShippingBin`, dan `struct FarmHouse` sudah 100% terverifikasi terhadap `baserom_a4ni.gba`.
+- **Catatan struktur:** seluruh layout `struct Coop`, `struct Barn`, `struct BarnSlot`, `struct Animal`, `struct Pet`, `struct DogObj`, `struct BarnAnimal`, `struct ChickenObj`, `struct CowObj`, `struct SheepObj`, `struct Farmer`, `struct FieldPlot`, `struct ShippingBin`, `struct FarmHouse`, dan `struct RucksackItem` sudah 100% terverifikasi terhadap `baserom_a4ni.gba`.
 
 ---
 
-## Rencana Lanjutan (Langkah 7)
-1. Decompile **`RucksackItem`**, **`held_item`**, **`Pet`/`Dog`**, dan **`Fridge`/`Shelf`**.
-2. Uji eksperimen **shiftable C build** di atas hirarki `Barn` + `BarnAnimal` + `Cow`/`Sheep` yang sudah hampir 100% C untuk mulai merancang spesies hewan baru!
+## Rencana Lanjutan (Langkah 8 — Gerbang Mod Konten Baru!)
+1. Bangun target **`make mod-build` (*shiftable C build*)** yang bisa memindahkan fungsi C yang diperbesar ke *free ROM tail* (`0x0875C244..0x08800000`, `671 KB` kosong!) otomatis via veneer THUMB, sehingga kita bebas menambah kode/fitur/spesies baru di `src/*.c` tanpa terikat batas ukuran byte ROM asli!
+2. Lanjutkan decompile **`Fridge`/`Shelf`** & **`held_item`**.
 
 ## Cara Build & Verifikasi
 ```bash
 cd /home/antigravity/hm-fomt-decomp/decomp_a4ni
 make match        # scan 1,907 kandidat pure-C dengan pret/agbcc
-make promote      # promosikan semua EXACT_MATCH + 37 unit manual (228 fungsi bernama)
-make -j4 compare  # compile 1,665 fungsi C + link + verifikasi SHA-1 byte-identical
+make promote      # promosikan semua EXACT_MATCH + 40 unit manual (255 fungsi bernama)
+make -j4 compare  # compile 1,689 fungsi C + link + verifikasi SHA-1 byte-identical
 ```
